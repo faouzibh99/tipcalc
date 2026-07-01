@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Tip Calculator with Sales Tax by State 2026 | TipAndTax</title>
+<meta name="description" content="Free tip calculator that automatically adds your state's sales tax. Reverse receipt calculator, tip creep detector, and split bill — all 50 states, 2026 rates."/>
+<link rel="canonical" href="https://tipandtax.app/"/>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet"/>
+<link rel="stylesheet" href="style.css"/>
+<script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "Tip & Tax Calculator",
+  "url": "https://tipandtax.app",
+  "description": "Free tip calculator with automatic state sales tax for all 50 US states. Reverse receipt calculator and tip creep detector included."
+}</script>
+</head>
+<body>
+<header class="site-header"><div class="container header-inner">
+<a href="index.html" class="logo"><div class="logo-mark">🧾</div>Tip<span class="accent">&Tax</span></a>
+<nav><a href="index.html">All States</a><a href="blog.html">Blog</a><a href="about.html">About</a><button class="dark-toggle" onclick="toggleDark()">🌙</button></nav>
+</div></header>
+
+<section class="hero">
+  <div class="container">
+    <div class="hero-eyebrow"><span class="live-dot"></span>Free · No Sign-Up · 2026 Tip & Tax Data · All 50 States</div>
+    <h1>Tip + Tax<br/><em>Calculator 2026</em></h1>
+    <p class="hero-sub">The only calculator that combines your state's sales tax with tipping — plus a reverse receipt checker and tip creep detector no one else has.</p>
+    <div class="trust-row">
+      <div class="trust-item"><span class="trust-icon">✓</span><span>100% Free</span></div>
+      <div class="trust-sep"></div>
+      <div class="trust-item"><span class="trust-icon">✓</span><span>State Tax Built-In</span></div>
+      <div class="trust-sep"></div>
+      <div class="trust-item"><span class="trust-icon">✓</span><span>Reverse Receipt Mode</span></div>
+      <div class="trust-sep"></div>
+      <div class="trust-item"><span class="trust-icon">⚡</span><span>Instant Results</span></div>
+    </div>
+    <a href="#states" class="btn-primary hero-btn">Choose Your State ↓</a>
+    <div class="hero-stats">
+      <div><strong>51</strong><span>States + DC</span></div>
+      <div><strong>19.4%</strong><span>National Avg Tip</span></div>
+      <div><strong>2</strong><span>Tools in 1</span></div>
+      <div><strong>Free</strong><span>Always</span></div>
+    </div>
+  </div>
+</section>
+
+<div class="container ad-slot"><div class="ad-label">Advertisement</div><div class="ad-placeholder">Ad Space — 728×90</div></div>
+
+<section class="state-grid-section" id="states">
+  <div class="container">
+    <p class="section-eyebrow">Select Your State</p>
+    <h2 class="section-title">Tip Calculator by State</h2>
+    <p class="section-sub">Each state has different sales tax and tipping culture. Click yours for a precise calculation.</p>
+    <div class="state-search-wrap">
+      <input type="text" placeholder="🔍  Search your state..." oninput="filterStates(this.value)"/>
+    </div>
+    <div class="state-grid" id="state-grid"><a href="alabama-tip-calculator.html" class="state-card">
+      <div class="state-abbr">AL</div>
+      <div class="state-info"><div class="state-name">Alabama</div><div class="state-rate-text">17.8% avg tip</div></div>
+      <span class="rate-badge rate-low">Low Tip</span>
+    </a>
+<a href="alaska-tip-calculator.html" class="state-card">
+      <div class="state-abbr">AK</div>
+      <div class="state-info"><div class="state-name">Alaska</div><div class="state-rate-text">19.4% avg tip</div></div>
+      <span class="rate-badge rate-mid">Avg</span>
+    </a>
+<a href="arizona-tip-calculator.html" class="state-card">
+      <div class="state-abbr">AZ</div>
+      <div class="state-info"><div class="state-name">Arizona</div><div class="state-rate-text">19.4% avg tip</div></div>
+      <span class="rate-badge rate-mid">Avg</span>
+    </a>
+<a href="arkansas-tip-calculator.html" class="state-card">
+      <div class="state-abbr">AR</div>
+      <div class="state-info"><div class="state-name">Arkansas</div><div class="state-rate-text">17.8% avg tip</div></div>
+      <span class="rate-badge rate-low">Low Tip</span>
+    </a>
+<a href="california-tip-calculator.html" class="state-card">
+      <div class="state-abbr">CA</div>
+      <div class="state-info"><div class="state-name">California</div><div class="state-rate-text">20.5% avg tip</div></div>
+      <span class="rate-badge rate-high">High Tip</span>
+    </a>
+<a href="colorado-tip-calculator.html" class="state-card">
+      <div class="state-abbr">CO</div>
+      <div class="state-info"><div class="state-name">Colorado</div><div class="state-rate-text">19.4% avg tip</div></div>
+      <span class="rate-badge rate-mid">Avg</span>
+    </a>
+<a href="connecticut-tip-calculator.html" class="state-card">
+      <div class="state-abbr">CT</div>
+      <div class="state-info"><div class="state-name">Connecticut</div><div class="state-rate-text">20.5% avg tip</div></div>
+      <span class="rate-badge rate-high">High Tip</span>
+    </a>
+<a href="delaware-tip-calculator.html" class="state-card">
+      <div class="state-abbr">DE</div>
+      <div class="state-info"><div class="state-name">Delaware</div><div class="state-rate-text">19.4% avg tip</div></div>
+      <span class="rate-badge rate-mid">Avg</span>
+    </a>
+<a href="florida-tip-calculator.html" class="state-card">
+      <div class="state-abbr">FL</div>
+      <div class="state-info"><div class="state-name">Florida</div><div class="state-rate-text">19.4% avg tip</div></div>
+      <span class="rate-badge rate-mid">Avg</span>
+    </a>
+<a href="georgia-tip-calculator.html" class="state-card">
+      <div class="state-abbr">GA</div>
+      <div class="state-info"><div class="state-name">Georgia</div><div class="state-rate-text">19.4% avg tip</div></div>
+      <span class="rate-badge rate-mid">Avg</span>
+    </a>
+<a href="hawaii-tip-calculator.html" class="state-card">
+      <div class="state-abbr">HI</div>
+      <div class="state-info"><div class="state-name">Hawaii</div><div class="state-rate-text">20.5% avg tip</div></div>
+      <span class="rate-badge rate-high">High Tip</span>
+    </a>
+<a href="idaho-tip-calculator.html" class="state-card">
+      <div class="state-abbr">ID</div>
+      <div class="state-info"><div class="state-name">Idaho</div><div class="state-rate-text">17.8% avg tip</div></div>
+      <span class="rate-badge rate-low">Low Tip</span>
+    </a>
+<a href="illinois-tip-calculator.html" class="state-card">
+      <div class="state-abbr">IL</div>
+      <div class="state-info"><div class="state-name">Illinois</div><div class="state-rate-text">20.5% avg tip</div></div>
+      <span class="rate-badge rate-high">High Tip</span>
+    </a>
+<a href="indiana-tip-calculator.html" class="state-card">
+      <div class="state-abbr">IN</div>
+      <div class="state-info"><div class="state-name">Indiana</div><div class="state-rate-text">19.4% avg tip</div></div>
+      <span class="rate-badge rate-mid">Avg</span>
+    </a>
+<a href="iowa-tip-calculator.html" class="state-card">
+      <div class="state-abbr">IA</div>
+      <div class="state-info"><div class="state-name">Iowa</div><div class="state-rate-text">19.4% avg tip</div></div>
+      <span class="rate-badge rate-mid">Avg</span>
+    </a>
+<a href="kansas-tip-calculator.html" class="state-card">
+      <div class="state-abbr">KS</div>
+      <div class="state-info"><div class="state-name">Kansas</div><div class="state-rate-text">19.4% avg tip</div></div>
+      <span class="rate-badge rate-mid">Avg</span>
+    </a>
+<a href="kentucky-tip-calculator.html" class="state-card">
+      <div class="state-abbr">KY</div>
+      <div class="state-info"><div class="state-name">Kentucky</div><div class="state-rate-text">19.4% avg tip</div></div>
+      <span class="rate-badge rate-mid">Avg</span>
+    </a>
+<a href="louisiana-tip-calculator.html" class="state-card">
+      <div class="state-abbr">LA</div>
+      <div class="state-info"><div class="state-name">Louisiana</div><div class="state-rate-text">19.4% avg tip</div></div>
+      <span class="rate-badge rate-mid">Avg</span>
+    </a>
+<a href="maine-tip-calculator.html" class="state-card">
+      <div class="state-abbr">ME</div>
+      <div class="state-info"><div class="state-name">Maine</div><div class="state-rate-text">17.8% avg tip</div></div>
+      <span class="rate-badge rate-low">Low Tip</span>
+    </a>
+<a href="maryland-tip-calculator.html" class="state-card">
+      <div class="state-abbr">MD</div>
+      <div class="state-info"><div class="state-name">Maryland</div><div class="state-rate-text">19.4% avg tip</div></div>
+      <span class="rate-badge rate-mid">Avg</span>
+    </a>
+<a href="massachusetts-tip-calculator.html" class="state-card">
+      <div class="state-abbr">MA</div>
+      <div class="state-info"><div class="state-name">Massachusetts</div><div class="state-rate-text">20.5% avg tip</div></div>
+      <span class="rate-badge rate-high">High Tip</span>
+    </a>
+<a href="michigan-tip-calculator.html" class="state-card">
+      <div class="state-abbr">MI</div>
+      <div class="state-info"><div class="state-name">Michigan</div><div class="state-rate-text">19.4% avg tip</div></div>
+      <span class="rate-badge rate-mid">Avg</span>
+    </a>
+<a href="minnesota-tip-calculator.html" class="state-card">
+      <div class="state-abbr">MN</div>
+      <div class="state-info"><div class="state-name">Minnesota</div><div class="state-rate-text">19.4% avg tip</div></div>
+      <span class="rate-badge rate-mid">Avg</span>
+    </a>
+<a href="mississippi-tip-calculator.html" class="state-card">
+      <div class="state-abbr">MS</div>
+      <div class="state-info"><div class="state-name">Mississippi</div><div class="state-rate-text">17.8% avg tip</div></div>
+      <span class="rate-badge rate-low">Low Tip</span>
+    </a>
+<a href="missouri-tip-calculator.html" class="state-card">
+      <div class="state-abbr">MO</div>
+      <div class="state-info"><div class="state-name">Missouri</div><div class="state-rate-text">19.4% avg tip</div></div>
+      <span class="rate-badge rate-mid">Avg</span>
+    </a>
+<a href="montana-tip-calculator.html" class="state-card">
+      <div class="state-abbr">MT</div>
+      <div class="state-info"><div class="state-name">Montana</div><div class="state-rate-text">17.8% avg tip</div></div>
+      <span class="rate-badge rate-low">Low Tip</span>
+    </a>
+<a href="nebraska-tip-calculator.html" class="state-card">
+      <div class="state-abbr">NE</div>
+      <div class="state-info"><div class="state-name">Nebraska</div><div class="state-rate-text">19.4% avg tip</div></div>
+      <span class="rate-badge rate-mid">Avg</span>
+    </a>
+<a href="nevada-tip-calculator.html" class="state-card">
+      <div class="state-abbr">NV</div>
+      <div class="state-info"><div class="state-name">Nevada</div><div class="state-rate-text">20.5% avg tip</div></div>
+      <span class="rate-badge rate-high">High Tip</span>
+    </a>
+<a href="new-hampshire-tip-calculator.html" class="state-card">
+      <div class="state-abbr">NH</div>
+      <div class="state-info"><div class="state-name">New Hampshire</div><div class="state-rate-text">19.4% avg tip</div></div>
+      <span class="rate-badge rate-mid">Avg</span>
+    </a>
+<a href="new-jersey-tip-calculator.html" class="state-card">
+      <div class="state-abbr">NJ</div>
+      <div class="state-info"><div class="state-name">New Jersey</div><div class="state-rate-text">20.5% avg tip</div></div>
+      <span class="rate-badge rate-high">High Tip</span>
+    </a>
+<a href="new-mexico-tip-calculator.html" class="state-card">
+      <div class="state-abbr">NM</div>
+      <div class="state-info"><div class="state-name">New Mexico</div><div class="state-rate-text">19.4% avg tip</div></div>
+      <span class="rate-badge rate-mid">Avg</span>
+    </a>
+<a href="new-york-tip-calculator.html" class="state-card">
+      <div class="state-abbr">NY</div>
+      <div class="state-info"><div class="state-name">New York</div><div class="state-rate-text">20.5% avg tip</div></div>
+      <span class="rate-badge rate-high">High Tip</span>
+    </a>
+<a href="north-carolina-tip-calculator.html" class="state-card">
+      <div class="state-abbr">NC</div>
+      <div class="state-info"><div class="state-name">North Carolina</div><div class="state-rate-text">19.4% avg tip</div></div>
+      <span class="rate-badge rate-mid">Avg</span>
+    </a>
+<a href="north-dakota-tip-calculator.html" class="state-card">
+      <div class="state-abbr">ND</div>
+      <div class="state-info"><div class="state-name">North Dakota</div><div class="state-rate-text">17.8% avg tip</div></div>
+      <span class="rate-badge rate-low">Low Tip</span>
+    </a>
+<a href="ohio-tip-calculator.html" class="state-card">
+      <div class="state-abbr">OH</div>
+      <div class="state-info"><div class="state-name">Ohio</div><div class="state-rate-text">19.4% avg tip</div></div>
+      <span class="rate-badge rate-mid">Avg</span>
+    </a>
+<a href="oklahoma-tip-calculator.html" class="state-card">
+      <div class="state-abbr">OK</div>
+      <div class="state-info"><div class="state-name">Oklahoma</div><div class="state-rate-text">19.4% avg tip</div></div>
+      <span class="rate-badge rate-mid">Avg</span>
+    </a>
+<a href="oregon-tip-calculator.html" class="state-card">
+      <div class="state-abbr">OR</div>
+      <div class="state-info"><div class="state-name">Oregon</div><div class="state-rate-text">19.4% avg tip</div></div>
+      <span class="rate-badge rate-mid">Avg</span>
+    </a>
+<a href="pennsylvania-tip-calculator.html" class="state-card">
+      <div class="state-abbr">PA</div>
+      <div class="state-info"><div class="state-name">Pennsylvania</div><div class="state-rate-text">19.4% avg tip</div></div>
+      <span class="rate-badge rate-mid">Avg</span>
+    </a>
+<a href="rhode-island-tip-calculator.html" class="state-card">
+      <div class="state-abbr">RI</div>
+      <div class="state-info"><div class="state-name">Rhode Island</div><div class="state-rate-text">19.4% avg tip</div></div>
+      <span class="rate-badge rate-mid">Avg</span>
+    </a>
+<a href="south-carolina-tip-calculator.html" class="state-card">
+      <div class="state-abbr">SC</div>
+      <div class="state-info"><div class="state-name">South Carolina</div><div class="state-rate-text">19.4% avg tip</div></div>
+      <span class="rate-badge rate-mid">Avg</span>
+    </a>
+<a href="south-dakota-tip-calculator.html" class="state-card">
+      <div class="state-abbr">SD</div>
+      <div class="state-info"><div class="state-name">South Dakota</div><div class="state-rate-text">17.8% avg tip</div></div>
+      <span class="rate-badge rate-low">Low Tip</span>
+    </a>
+<a href="tennessee-tip-calculator.html" class="state-card">
+      <div class="state-abbr">TN</div>
+      <div class="state-info"><div class="state-name">Tennessee</div><div class="state-rate-text">19.4% avg tip</div></div>
+      <span class="rate-badge rate-mid">Avg</span>
+    </a>
+<a href="texas-tip-calculator.html" class="state-card">
+      <div class="state-abbr">TX</div>
+      <div class="state-info"><div class="state-name">Texas</div><div class="state-rate-text">19.4% avg tip</div></div>
+      <span class="rate-badge rate-mid">Avg</span>
+    </a>
+<a href="utah-tip-calculator.html" class="state-card">
+      <div class="state-abbr">UT</div>
+      <div class="state-info"><div class="state-name">Utah</div><div class="state-rate-text">19.4% avg tip</div></div>
+      <span class="rate-badge rate-mid">Avg</span>
+    </a>
+<a href="vermont-tip-calculator.html" class="state-card">
+      <div class="state-abbr">VT</div>
+      <div class="state-info"><div class="state-name">Vermont</div><div class="state-rate-text">19.4% avg tip</div></div>
+      <span class="rate-badge rate-mid">Avg</span>
+    </a>
+<a href="virginia-tip-calculator.html" class="state-card">
+      <div class="state-abbr">VA</div>
+      <div class="state-info"><div class="state-name">Virginia</div><div class="state-rate-text">19.4% avg tip</div></div>
+      <span class="rate-badge rate-mid">Avg</span>
+    </a>
+<a href="washington-tip-calculator.html" class="state-card">
+      <div class="state-abbr">WA</div>
+      <div class="state-info"><div class="state-name">Washington</div><div class="state-rate-text">20.5% avg tip</div></div>
+      <span class="rate-badge rate-high">High Tip</span>
+    </a>
+<a href="west-virginia-tip-calculator.html" class="state-card">
+      <div class="state-abbr">WV</div>
+      <div class="state-info"><div class="state-name">West Virginia</div><div class="state-rate-text">17.8% avg tip</div></div>
+      <span class="rate-badge rate-low">Low Tip</span>
+    </a>
+<a href="wisconsin-tip-calculator.html" class="state-card">
+      <div class="state-abbr">WI</div>
+      <div class="state-info"><div class="state-name">Wisconsin</div><div class="state-rate-text">19.4% avg tip</div></div>
+      <span class="rate-badge rate-mid">Avg</span>
+    </a>
+<a href="wyoming-tip-calculator.html" class="state-card">
+      <div class="state-abbr">WY</div>
+      <div class="state-info"><div class="state-name">Wyoming</div><div class="state-rate-text">17.8% avg tip</div></div>
+      <span class="rate-badge rate-low">Low Tip</span>
+    </a>
+<a href="district-of-columbia-tip-calculator.html" class="state-card">
+      <div class="state-abbr">DC</div>
+      <div class="state-info"><div class="state-name">District of Columbia</div><div class="state-rate-text">20.5% avg tip</div></div>
+      <span class="rate-badge rate-high">High Tip</span>
+    </a>
+</div>
+  </div>
+</section>
+
+<div class="container ad-slot"><div class="ad-label">Advertisement</div><div class="ad-placeholder">Ad Space — 728×90</div></div>
+
+<section class="faq-section">
+  <div class="container">
+    <p class="section-eyebrow">Questions</p>
+    <h2>Frequently Asked Questions</h2>
+    <div class="faq-list">
+      <div class="faq-item"><button class="faq-q" onclick="toggleFaq(this)">Should I tip before or after tax?<span class="faq-icon">+</span></button><div class="faq-a">Etiquette experts agree: tipping on the pre-tax subtotal is technically correct since the tip is for food and service, not the government's cut. However, most Americans tip on the post-tax total because it's the larger visible number on the receipt. Both are socially acceptable — pre-tax just saves you a small amount.</div></div>
+      <div class="faq-item"><button class="faq-q" onclick="toggleFaq(this)">What is the national average restaurant tip in 2026?<span class="faq-icon">+</span></button><div class="faq-a">The national average is 19.4% at full-service restaurants in 2026, based on Toast and National Restaurant Association data. This has held steady between 19-20% since 2023.</div></div>
+      <div class="faq-item"><button class="faq-q" onclick="toggleFaq(this)">What is the "Reverse Receipt" calculator?<span class="faq-icon">+</span></button><div class="faq-a">Enter the total amount charged on your bank statement, and our calculator works backward to estimate the original subtotal, the tax applied, and the effective tip percentage you actually paid. Useful for checking if a restaurant correctly applied your intended tip.</div></div>
+      <div class="faq-item"><button class="faq-q" onclick="toggleFaq(this)">What is "tip creep"?<span class="faq-icon">+</span></button><div class="faq-a">Tip creep refers to the gradual increase in expected tip percentages and the spread of tip prompts to services that traditionally didn't require tipping (counter service, self-checkout, etc). Our calculator flags when your tip is significantly above or below your state's typical range.</div></div>
+      <div class="faq-item"><button class="faq-q" onclick="toggleFaq(this)">Does tipping culture vary by state?<span class="faq-icon">+</span></button><div class="faq-a">Yes. States with no tip credit (where servers receive full minimum wage before tips) like California, Washington, and Minnesota tend to see slightly different tipping norms than states where tipped employees rely heavily on tips to reach minimum wage, like Texas or Georgia.</div></div>
+    </div>
+  </div>
+</section>
+
+<footer class="site-footer"><div class="container footer-inner">
+<div class="footer-brand"><a href="index.html" class="logo"><div class="logo-mark">🧾</div>Tip<span class="accent">&Tax</span></a><p>Free tip + sales tax calculator for all 50 US states.</p></div>
+<div class="footer-hr"></div>
+<div class="footer-links"><a href="index.html">All States</a><a href="blog.html">Blog</a><a href="about.html">About</a><a href="privacy.html">Privacy</a></div>
+<p class="footer-copy">© 2026 TipAndTax.app — For informational purposes only.</p>
+</div></footer>
+<script>
+function filterStates(q){var cards=document.querySelectorAll('.state-card');q=q.toLowerCase();cards.forEach(function(c){var t=c.textContent.toLowerCase();c.style.display=t.includes(q)?'':'none';});}
+</script>
+<script>
+function toggleDark(){document.body.classList.toggle('dark');var b=document.querySelector('.dark-toggle');b.textContent=document.body.classList.contains('dark')?'☀️':'🌙';localStorage.setItem('theme',document.body.classList.contains('dark')?'dark':'light');}
+function toggleFaq(btn){var a=btn.nextElementSibling;var i=btn.querySelector('.faq-icon');var o=a.classList.contains('open');document.querySelectorAll('.faq-a').forEach(function(x){x.classList.remove('open');});document.querySelectorAll('.faq-icon').forEach(function(x){x.textContent='+';});if(!o){a.classList.add('open');i.textContent='−';}}
+window.addEventListener('load',function(){if(localStorage.getItem('theme')==='dark'){document.body.classList.add('dark');var b=document.querySelector('.dark-toggle');if(b)b.textContent='☀️';}});
+</script>
+</body></html>

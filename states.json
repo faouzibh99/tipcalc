@@ -1,0 +1,514 @@
+{
+  "states": [
+    {
+      "slug": "alabama",
+      "name": "Alabama",
+      "abbr": "AL",
+      "sales_tax": 9.22,
+      "tipped_wage": 2.13,
+      "min_wage": 7.25,
+      "no_tip_credit": false,
+      "avg_tip_pct": 17.8
+    },
+    {
+      "slug": "alaska",
+      "name": "Alaska",
+      "abbr": "AK",
+      "sales_tax": 1.76,
+      "tipped_wage": 14.0,
+      "min_wage": 14.0,
+      "no_tip_credit": true,
+      "avg_tip_pct": 19.4
+    },
+    {
+      "slug": "arizona",
+      "name": "Arizona",
+      "abbr": "AZ",
+      "sales_tax": 8.37,
+      "tipped_wage": 12.15,
+      "min_wage": 15.15,
+      "no_tip_credit": false,
+      "avg_tip_pct": 19.4
+    },
+    {
+      "slug": "arkansas",
+      "name": "Arkansas",
+      "abbr": "AR",
+      "sales_tax": 9.43,
+      "tipped_wage": 2.63,
+      "min_wage": 11.0,
+      "no_tip_credit": false,
+      "avg_tip_pct": 17.8
+    },
+    {
+      "slug": "california",
+      "name": "California",
+      "abbr": "CA",
+      "sales_tax": 8.82,
+      "tipped_wage": 16.9,
+      "min_wage": 16.9,
+      "no_tip_credit": true,
+      "avg_tip_pct": 20.5
+    },
+    {
+      "slug": "colorado",
+      "name": "Colorado",
+      "abbr": "CO",
+      "sales_tax": 7.72,
+      "tipped_wage": 12.14,
+      "min_wage": 15.16,
+      "no_tip_credit": false,
+      "avg_tip_pct": 19.4
+    },
+    {
+      "slug": "connecticut",
+      "name": "Connecticut",
+      "abbr": "CT",
+      "sales_tax": 6.35,
+      "tipped_wage": 6.38,
+      "min_wage": 16.94,
+      "no_tip_credit": false,
+      "avg_tip_pct": 20.5
+    },
+    {
+      "slug": "delaware",
+      "name": "Delaware",
+      "abbr": "DE",
+      "sales_tax": 0.0,
+      "tipped_wage": 2.23,
+      "min_wage": 15.0,
+      "no_tip_credit": false,
+      "avg_tip_pct": 19.4
+    },
+    {
+      "slug": "florida",
+      "name": "Florida",
+      "abbr": "FL",
+      "sales_tax": 7.01,
+      "tipped_wage": 11.98,
+      "min_wage": 15.0,
+      "no_tip_credit": false,
+      "avg_tip_pct": 19.4
+    },
+    {
+      "slug": "georgia",
+      "name": "Georgia",
+      "abbr": "GA",
+      "sales_tax": 7.35,
+      "tipped_wage": 2.13,
+      "min_wage": 7.25,
+      "no_tip_credit": false,
+      "avg_tip_pct": 19.4
+    },
+    {
+      "slug": "hawaii",
+      "name": "Hawaii",
+      "abbr": "HI",
+      "sales_tax": 4.44,
+      "tipped_wage": 13.0,
+      "min_wage": 16.0,
+      "no_tip_credit": false,
+      "avg_tip_pct": 20.5
+    },
+    {
+      "slug": "idaho",
+      "name": "Idaho",
+      "abbr": "ID",
+      "sales_tax": 6.03,
+      "tipped_wage": 3.35,
+      "min_wage": 7.25,
+      "no_tip_credit": false,
+      "avg_tip_pct": 17.8
+    },
+    {
+      "slug": "illinois",
+      "name": "Illinois",
+      "abbr": "IL",
+      "sales_tax": 8.74,
+      "tipped_wage": 9.0,
+      "min_wage": 15.0,
+      "no_tip_credit": false,
+      "avg_tip_pct": 20.5
+    },
+    {
+      "slug": "indiana",
+      "name": "Indiana",
+      "abbr": "IN",
+      "sales_tax": 7.0,
+      "tipped_wage": 2.13,
+      "min_wage": 7.25,
+      "no_tip_credit": false,
+      "avg_tip_pct": 19.4
+    },
+    {
+      "slug": "iowa",
+      "name": "Iowa",
+      "abbr": "IA",
+      "sales_tax": 6.94,
+      "tipped_wage": 4.35,
+      "min_wage": 7.25,
+      "no_tip_credit": false,
+      "avg_tip_pct": 19.4
+    },
+    {
+      "slug": "kansas",
+      "name": "Kansas",
+      "abbr": "KS",
+      "sales_tax": 8.72,
+      "tipped_wage": 2.13,
+      "min_wage": 7.25,
+      "no_tip_credit": false,
+      "avg_tip_pct": 19.4
+    },
+    {
+      "slug": "kentucky",
+      "name": "Kentucky",
+      "abbr": "KY",
+      "sales_tax": 6.0,
+      "tipped_wage": 2.13,
+      "min_wage": 7.25,
+      "no_tip_credit": false,
+      "avg_tip_pct": 19.4
+    },
+    {
+      "slug": "louisiana",
+      "name": "Louisiana",
+      "abbr": "LA",
+      "sales_tax": 9.55,
+      "tipped_wage": 2.13,
+      "min_wage": 7.25,
+      "no_tip_credit": false,
+      "avg_tip_pct": 19.4
+    },
+    {
+      "slug": "maine",
+      "name": "Maine",
+      "abbr": "ME",
+      "sales_tax": 5.5,
+      "tipped_wage": 7.55,
+      "min_wage": 15.1,
+      "no_tip_credit": false,
+      "avg_tip_pct": 17.8
+    },
+    {
+      "slug": "maryland",
+      "name": "Maryland",
+      "abbr": "MD",
+      "sales_tax": 6.0,
+      "tipped_wage": 3.63,
+      "min_wage": 15.0,
+      "no_tip_credit": false,
+      "avg_tip_pct": 19.4
+    },
+    {
+      "slug": "massachusetts",
+      "name": "Massachusetts",
+      "abbr": "MA",
+      "sales_tax": 6.25,
+      "tipped_wage": 6.75,
+      "min_wage": 15.0,
+      "no_tip_credit": false,
+      "avg_tip_pct": 20.5
+    },
+    {
+      "slug": "michigan",
+      "name": "Michigan",
+      "abbr": "MI",
+      "sales_tax": 6.0,
+      "tipped_wage": 6.87,
+      "min_wage": 13.73,
+      "no_tip_credit": false,
+      "avg_tip_pct": 19.4
+    },
+    {
+      "slug": "minnesota",
+      "name": "Minnesota",
+      "abbr": "MN",
+      "sales_tax": 7.46,
+      "tipped_wage": 11.41,
+      "min_wage": 11.41,
+      "no_tip_credit": true,
+      "avg_tip_pct": 19.4
+    },
+    {
+      "slug": "mississippi",
+      "name": "Mississippi",
+      "abbr": "MS",
+      "sales_tax": 7.07,
+      "tipped_wage": 2.13,
+      "min_wage": 7.25,
+      "no_tip_credit": false,
+      "avg_tip_pct": 17.8
+    },
+    {
+      "slug": "missouri",
+      "name": "Missouri",
+      "abbr": "MO",
+      "sales_tax": 8.19,
+      "tipped_wage": 7.5,
+      "min_wage": 15.0,
+      "no_tip_credit": false,
+      "avg_tip_pct": 19.4
+    },
+    {
+      "slug": "montana",
+      "name": "Montana",
+      "abbr": "MT",
+      "sales_tax": 0.0,
+      "tipped_wage": 10.85,
+      "min_wage": 10.85,
+      "no_tip_credit": true,
+      "avg_tip_pct": 17.8
+    },
+    {
+      "slug": "nebraska",
+      "name": "Nebraska",
+      "abbr": "NE",
+      "sales_tax": 6.94,
+      "tipped_wage": 2.13,
+      "min_wage": 15.0,
+      "no_tip_credit": false,
+      "avg_tip_pct": 19.4
+    },
+    {
+      "slug": "nevada",
+      "name": "Nevada",
+      "abbr": "NV",
+      "sales_tax": 8.23,
+      "tipped_wage": 12.0,
+      "min_wage": 12.0,
+      "no_tip_credit": true,
+      "avg_tip_pct": 20.5
+    },
+    {
+      "slug": "new-hampshire",
+      "name": "New Hampshire",
+      "abbr": "NH",
+      "sales_tax": 0.0,
+      "tipped_wage": 3.27,
+      "min_wage": 7.25,
+      "no_tip_credit": false,
+      "avg_tip_pct": 19.4
+    },
+    {
+      "slug": "new-jersey",
+      "name": "New Jersey",
+      "abbr": "NJ",
+      "sales_tax": 6.625,
+      "tipped_wage": 5.62,
+      "min_wage": 15.92,
+      "no_tip_credit": false,
+      "avg_tip_pct": 20.5
+    },
+    {
+      "slug": "new-mexico",
+      "name": "New Mexico",
+      "abbr": "NM",
+      "sales_tax": 7.72,
+      "tipped_wage": 3.0,
+      "min_wage": 12.0,
+      "no_tip_credit": false,
+      "avg_tip_pct": 19.4
+    },
+    {
+      "slug": "new-york",
+      "name": "New York",
+      "abbr": "NY",
+      "sales_tax": 8.52,
+      "tipped_wage": 14.15,
+      "min_wage": 17.0,
+      "no_tip_credit": false,
+      "avg_tip_pct": 20.5
+    },
+    {
+      "slug": "north-carolina",
+      "name": "North Carolina",
+      "abbr": "NC",
+      "sales_tax": 6.97,
+      "tipped_wage": 2.13,
+      "min_wage": 7.25,
+      "no_tip_credit": false,
+      "avg_tip_pct": 19.4
+    },
+    {
+      "slug": "north-dakota",
+      "name": "North Dakota",
+      "abbr": "ND",
+      "sales_tax": 6.85,
+      "tipped_wage": 4.86,
+      "min_wage": 7.25,
+      "no_tip_credit": false,
+      "avg_tip_pct": 17.8
+    },
+    {
+      "slug": "ohio",
+      "name": "Ohio",
+      "abbr": "OH",
+      "sales_tax": 7.17,
+      "tipped_wage": 5.5,
+      "min_wage": 11.0,
+      "no_tip_credit": false,
+      "avg_tip_pct": 19.4
+    },
+    {
+      "slug": "oklahoma",
+      "name": "Oklahoma",
+      "abbr": "OK",
+      "sales_tax": 8.97,
+      "tipped_wage": 2.13,
+      "min_wage": 7.25,
+      "no_tip_credit": false,
+      "avg_tip_pct": 19.4
+    },
+    {
+      "slug": "oregon",
+      "name": "Oregon",
+      "abbr": "OR",
+      "sales_tax": 0.0,
+      "tipped_wage": 15.05,
+      "min_wage": 15.05,
+      "no_tip_credit": true,
+      "avg_tip_pct": 19.4
+    },
+    {
+      "slug": "pennsylvania",
+      "name": "Pennsylvania",
+      "abbr": "PA",
+      "sales_tax": 6.34,
+      "tipped_wage": 2.83,
+      "min_wage": 7.25,
+      "no_tip_credit": false,
+      "avg_tip_pct": 19.4
+    },
+    {
+      "slug": "rhode-island",
+      "name": "Rhode Island",
+      "abbr": "RI",
+      "sales_tax": 7.0,
+      "tipped_wage": 3.89,
+      "min_wage": 16.0,
+      "no_tip_credit": false,
+      "avg_tip_pct": 19.4
+    },
+    {
+      "slug": "south-carolina",
+      "name": "South Carolina",
+      "abbr": "SC",
+      "sales_tax": 7.43,
+      "tipped_wage": 2.13,
+      "min_wage": 7.25,
+      "no_tip_credit": false,
+      "avg_tip_pct": 19.4
+    },
+    {
+      "slug": "south-dakota",
+      "name": "South Dakota",
+      "abbr": "SD",
+      "sales_tax": 6.1,
+      "tipped_wage": 5.925,
+      "min_wage": 11.85,
+      "no_tip_credit": false,
+      "avg_tip_pct": 17.8
+    },
+    {
+      "slug": "tennessee",
+      "name": "Tennessee",
+      "abbr": "TN",
+      "sales_tax": 9.55,
+      "tipped_wage": 2.13,
+      "min_wage": 7.25,
+      "no_tip_credit": false,
+      "avg_tip_pct": 19.4
+    },
+    {
+      "slug": "texas",
+      "name": "Texas",
+      "abbr": "TX",
+      "sales_tax": 8.2,
+      "tipped_wage": 2.13,
+      "min_wage": 7.25,
+      "no_tip_credit": false,
+      "avg_tip_pct": 19.4
+    },
+    {
+      "slug": "utah",
+      "name": "Utah",
+      "abbr": "UT",
+      "sales_tax": 7.19,
+      "tipped_wage": 2.13,
+      "min_wage": 7.25,
+      "no_tip_credit": false,
+      "avg_tip_pct": 19.4
+    },
+    {
+      "slug": "vermont",
+      "name": "Vermont",
+      "abbr": "VT",
+      "sales_tax": 6.18,
+      "tipped_wage": 7.21,
+      "min_wage": 14.42,
+      "no_tip_credit": false,
+      "avg_tip_pct": 19.4
+    },
+    {
+      "slug": "virginia",
+      "name": "Virginia",
+      "abbr": "VA",
+      "sales_tax": 5.73,
+      "tipped_wage": 6.385,
+      "min_wage": 12.77,
+      "no_tip_credit": false,
+      "avg_tip_pct": 19.4
+    },
+    {
+      "slug": "washington",
+      "name": "Washington",
+      "abbr": "WA",
+      "sales_tax": 9.23,
+      "tipped_wage": 17.13,
+      "min_wage": 17.13,
+      "no_tip_credit": true,
+      "avg_tip_pct": 20.5
+    },
+    {
+      "slug": "west-virginia",
+      "name": "West Virginia",
+      "abbr": "WV",
+      "sales_tax": 6.39,
+      "tipped_wage": 2.62,
+      "min_wage": 8.75,
+      "no_tip_credit": false,
+      "avg_tip_pct": 17.8
+    },
+    {
+      "slug": "wisconsin",
+      "name": "Wisconsin",
+      "abbr": "WI",
+      "sales_tax": 5.44,
+      "tipped_wage": 2.33,
+      "min_wage": 7.25,
+      "no_tip_credit": false,
+      "avg_tip_pct": 19.4
+    },
+    {
+      "slug": "wyoming",
+      "name": "Wyoming",
+      "abbr": "WY",
+      "sales_tax": 5.36,
+      "tipped_wage": 2.13,
+      "min_wage": 7.25,
+      "no_tip_credit": false,
+      "avg_tip_pct": 17.8
+    },
+    {
+      "slug": "district-of-columbia",
+      "name": "District of Columbia",
+      "abbr": "DC",
+      "sales_tax": 6.0,
+      "tipped_wage": 10.0,
+      "min_wage": 17.95,
+      "no_tip_credit": false,
+      "avg_tip_pct": 20.5
+    }
+  ]
+}

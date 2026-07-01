@@ -1,0 +1,48 @@
+.breadcrumb{font-size:0.78rem;color:var(--gray2);margin-bottom:16px}
+.breadcrumb a{color:var(--red);text-decoration:none;font-weight:600}
+.state-hero{background:var(--white);border-bottom:1px solid var(--border);padding:36px 0 32px}
+.state-hero-inner{display:flex;align-items:flex-start;gap:20px}
+.state-abbr-big{font-size:2.6rem;font-weight:800;color:var(--red);min-width:76px;text-align:center;background:linear-gradient(135deg,#FDF0E8,#F7E0D0);border-radius:14px;padding:10px 14px;letter-spacing:-0.02em;flex-shrink:0}
+.state-hero h1{font-size:clamp(1.5rem,4vw,2.1rem);font-weight:800;letter-spacing:-0.03em;line-height:1.15;color:var(--ink);margin-bottom:10px}
+.year-tag{background:linear-gradient(135deg,var(--red),var(--gold));-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text}
+.state-hero-sub{font-size:0.9rem;color:var(--gray);line-height:1.65;max-width:480px;margin-bottom:18px}
+.quick-facts{display:flex;align-items:center;gap:0;background:var(--cream2);border:1.5px solid var(--border);border-radius:12px;padding:11px 16px;flex-wrap:wrap}
+.qf-item{display:flex;flex-direction:column;align-items:center;padding:0 16px}
+.qf-label{font-size:0.62rem;font-weight:700;text-transform:uppercase;letter-spacing:0.08em;color:var(--gray2);margin-bottom:3px}
+.qf-item strong{font-size:1.05rem;font-weight:800;color:var(--ink)}
+.qf-sep{width:1px;height:28px;background:var(--border);flex-shrink:0}
+
+.calc-section-wide{padding:40px 0 60px}
+.calc-layout{display:grid;grid-template-columns:1fr 300px;gap:24px;align-items:start}
+.calc-main{display:flex;flex-direction:column;gap:18px}
+
+.info-card{background:var(--white);border:1.5px solid var(--border);border-radius:14px;padding:22px}
+.info-card h3{font-size:0.97rem;font-weight:800;margin-bottom:10px;color:var(--ink)}
+.info-card p{font-size:0.86rem;color:var(--gray);line-height:1.7;margin-bottom:10px}
+.info-card ul{padding-left:18px;display:flex;flex-direction:column;gap:5px}
+.info-card li{font-size:0.84rem;color:var(--gray);line-height:1.6}
+.info-card li strong{color:var(--ink)}
+
+.calc-sidebar{display:flex;flex-direction:column;gap:14px;position:sticky;top:76px}
+.sidebar-card{background:var(--white);border:1.5px solid var(--border);border-radius:14px;padding:18px}
+.sidebar-card h4{font-size:0.82rem;font-weight:800;color:var(--ink);margin-bottom:11px;text-transform:uppercase;letter-spacing:0.05em}
+.facts-list{display:flex;flex-direction:column;gap:7px}
+.fact-row{display:flex;justify-content:space-between;align-items:center;font-size:0.81rem;padding-bottom:7px;border-bottom:1px solid var(--border)}
+.fact-row:last-child{border-bottom:none;padding-bottom:0}
+.fact-row span{color:var(--gray);font-weight:500}
+.fact-row strong{color:var(--ink);font-weight:700}
+
+.wage-link-card{background:linear-gradient(135deg,#FDF0E8,#FFF7ED);border:1.5px solid #F0D5BE;border-radius:14px;padding:18px;font-size:0.85rem;line-height:1.6;color:var(--ink2)}
+.wage-link-card a{color:var(--red);font-weight:700;text-decoration:none}
+.wage-link-card a:hover{text-decoration:underline}
+
+body.dark .state-hero{background:#1F1815;border-color:#3A2F28}
+body.dark .info-card,body.dark .sidebar-card{background:#241D18;border-color:#3A2F28}
+body.dark .quick-facts{background:#1F1815}
+
+@media(max-width:720px){
+  .calc-layout{grid-template-columns:1fr}
+  .calc-sidebar{position:static}
+  .state-hero-inner{flex-direction:column}
+  .qf-item{padding:0 10px}
+}

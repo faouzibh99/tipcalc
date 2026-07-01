@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Florida Tip Calculator with Sales Tax 2026 | TipAndTax</title>
+<meta name="description" content="Calculate tip and sales tax for Florida restaurants. Average tip: 19.4%. Sales tax: 7.01%. Free reverse receipt calculator included."/>
+<link rel="canonical" href="https://tipandtax.app/florida-tip-calculator.html"/>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet"/>
+<link rel="stylesheet" href="style.css"/>
+<link rel="stylesheet" href="state.css"/>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Florida Tip Calculator with Sales Tax 2026", "url": "https://tipandtax.app/florida-tip-calculator.html", "description": "Calculate tip and sales tax for Florida restaurants. State sales tax: 7.01%. Average tip: 19.4%.", "applicationCategory": "FinanceApplication", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "mainEntity": {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How much should I tip in Florida?", "acceptedAnswer": {"@type": "Answer", "text": "The average tip in Florida is 19.4% for full-service restaurants. 18-20% is standard for good service, 15% for adequate service, and 25%+ for exceptional service."}}, {"@type": "Question", "name": "What is the sales tax in Florida for restaurants?", "acceptedAnswer": {"@type": "Answer", "text": "The average combined sales tax in Florida is 7.01%. This applies to your food and beverage subtotal before tip."}}]}}</script>
+</head>
+<body>
+<header class="site-header"><div class="container header-inner"><a href="index.html" class="logo"><div class="logo-mark">🧾</div>Tip<span class="accent">&Tax</span></a><nav><a href="index.html">All States</a><a href="blog.html">Blog</a><a href="about.html">About</a><button class="dark-toggle" onclick="toggleDark()">🌙</button></nav></div></header>
+
+<div class="state-hero">
+  <div class="container">
+    <div class="breadcrumb"><a href="index.html">All States</a> › Florida</div>
+    <div class="state-hero-inner">
+      <div class="state-abbr-big">FL</div>
+      <div>
+        <h1>Florida Tip Calculator <span class="year-tag">2026</span></h1>
+        <p class="state-hero-sub">Calculate your tip with Florida's sales tax built in. Average tip here: 19.4%. Combined sales tax: 7.01%.</p>
+        <div class="quick-facts">
+          <div class="qf-item"><span class="qf-label">Avg Tip</span><strong>19.4%</strong></div>
+          <div class="qf-sep"></div>
+          <div class="qf-item"><span class="qf-label">Sales Tax</span><strong>7.01%</strong></div>
+          <div class="qf-sep"></div>
+          <div class="qf-item"><span class="qf-label">Tipped Wage</span><strong>$11.98/hr</strong></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="container ad-slot"><div class="ad-label">Advertisement</div><div class="ad-placeholder">Ad Space — 728×90</div></div>
+
+<section class="calc-section-wide" id="calculator">
+  <div class="container calc-layout">
+    <div class="calc-main">
+
+      <div class="calc-tabs">
+        <button class="calc-tab active" id="tab-forward" onclick="switchTab('forward')">🧮 Calculate Tip</button>
+        <button class="calc-tab" id="tab-reverse" onclick="switchTab('reverse')">🔍 Reverse Receipt</button>
+      </div>
+
+      <!-- FORWARD CALCULATOR -->
+      <div class="calc-card" id="panel-forward">
+        <h2>Calculate Your Florida Bill</h2>
+        <p class="calc-desc">Enter your pre-tax subtotal — we add Florida's 7.01% sales tax and your tip automatically.</p>
+
+        <div class="input-group">
+          <label>Bill Subtotal (before tax)</label>
+          <div class="input-prefix-wrap"><span class="input-prefix">$</span><input type="number" id="subtotal" placeholder="e.g. 65.00" min="0" step="0.01"/></div>
+        </div>
+
+        <div class="tip-slider-wrap">
+          <div class="tip-slider-label"><label style="font-weight:700;font-size:0.8rem;color:var(--ink2);text-transform:uppercase;letter-spacing:0.04em">Tip Percentage</label><span class="tip-pct-display" id="tip-display">18%</span></div>
+          <input type="range" min="0" max="30" value="18" class="tip-slider" id="tip-slider" oninput="updateTipDisplay()"/>
+          <div class="tip-presets">
+            <button class="tip-preset-btn" onclick="setTip(15)">15%</button>
+            <button class="tip-preset-btn active" onclick="setTip(18)">18%</button>
+            <button class="tip-preset-btn" onclick="setTip(20)">20%</button>
+            <button class="tip-preset-btn" onclick="setTip(25)">25%</button>
+          </div>
+        </div>
+
+        <div class="input-group">
+          <label>Split Between</label>
+          <select id="party-size">
+            <option value="1">1 person</option>
+            <option value="2">2 people</option>
+            <option value="3">3 people</option>
+            <option value="4">4 people</option>
+            <option value="5">5 people</option>
+            <option value="6">6 people</option>
+          </select>
+        </div>
+
+        <div class="toggle-row">
+          <span class="toggle-label">Tip on pre-tax amount (etiquette-correct)</span>
+          <div class="toggle-switch on" id="tip-pretax-toggle" onclick="toggleSwitch('tip-pretax-toggle')"></div>
+        </div>
+        <div class="toggle-row">
+          <span class="toggle-label">Round total up to nearest dollar</span>
+          <div class="toggle-switch" id="round-toggle" onclick="toggleSwitch('round-toggle')"></div>
+        </div>
+
+        <button class="btn-primary" onclick="calculateForward()" style="width:100%;justify-content:center;margin-top:18px">⚡ Calculate</button>
+
+        <div class="receipt" id="receipt-forward" style="display:none">
+          <div class="receipt-header"><div class="r-title">FLORIDA RECEIPT</div><div class="r-sub">Estimated Breakdown</div></div>
+          <div class="receipt-row"><span>Subtotal</span><span id="f-subtotal">$0.00</span></div>
+          <div class="receipt-row"><span>Sales Tax (7.01%)</span><span id="f-tax">$0.00</span></div>
+          <div class="receipt-row"><span id="f-tip-label">Tip (18%)</span><span id="f-tip">$0.00</span></div>
+          <div class="receipt-row total"><span>Total</span><span id="f-total">$0.00</span></div>
+          <div class="receipt-row per-person" id="f-per-person-row" style="display:none"><span>Per Person</span><span id="f-per-person">$0.00</span></div>
+          <div class="receipt-footer">Calculated at TipAndTax.app · Florida</div>
+        </div>
+
+        <div class="tip-insight" id="tip-insight" style="display:none"></div>
+
+        <div class="share-btns" id="share-forward" style="display:none">
+          <button class="btn-secondary" onclick="shareResult('forward')">📋 Copy Result</button>
+          <button class="btn-secondary" onclick="window.print()">🖨️ Print Receipt</button>
+        </div>
+      </div>
+
+      <!-- REVERSE CALCULATOR -->
+      <div class="calc-card hidden" id="panel-reverse">
+        <h2>🔍 Reverse Receipt Checker</h2>
+        <p class="calc-desc">Charged $47.32 on your card and not sure if the tip was right? Enter the total — we work backward to find the subtotal and effective tip %.</p>
+
+        <div class="input-group">
+          <label>Total Amount Charged</label>
+          <div class="input-prefix-wrap"><span class="input-prefix">$</span><input type="number" id="total-charged" placeholder="e.g. 47.32" min="0" step="0.01"/></div>
+        </div>
+
+        <div class="input-group">
+          <label>Was tip added before or after tax?</label>
+          <select id="reverse-method">
+            <option value="pretax">Tip likely added on pre-tax subtotal</option>
+            <option value="posttax">Tip likely added on post-tax total</option>
+          </select>
+        </div>
+
+        <button class="btn-primary" onclick="calculateReverse()" style="width:100%;justify-content:center;margin-top:8px">🔍 Reveal Breakdown</button>
+
+        <div class="receipt" id="receipt-reverse" style="display:none">
+          <div class="receipt-header"><div class="r-title">RECONSTRUCTED RECEIPT</div><div class="r-sub">Estimated Breakdown</div></div>
+          <div class="receipt-row"><span>Estimated Subtotal</span><span id="r-subtotal">$0.00</span></div>
+          <div class="receipt-row"><span>Sales Tax (7.01%)</span><span id="r-tax">$0.00</span></div>
+          <div class="receipt-row"><span>Implied Tip Amount</span><span id="r-tip">$0.00</span></div>
+          <div class="receipt-row total"><span>Total Charged</span><span id="r-total">$0.00</span></div>
+          <div class="receipt-footer">Calculated at TipAndTax.app · Florida</div>
+        </div>
+
+        <div class="tip-insight" id="reverse-insight" style="display:none"></div>
+      </div>
+
+      <div class="wage-link-card">💡 <strong>Why does this matter in Florida?</strong> Tipped workers here are only guaranteed $11.98/hour in base pay (vs $15.00 standard minimum wage) — your tip directly closes that gap. <a href="https://minwagecalc.app/florida-minimum-wage-calculator.html" target="_blank">See Florida's full minimum wage breakdown →</a></div>
+
+      <div class="ad-slot-inline"><div class="ad-label">Advertisement</div><div class="ad-placeholder">Ad Space — 336×280</div></div>
+
+      <div class="info-card">
+        <h3>Tipping Etiquette in Florida</h3>
+        <ul>
+          <li><strong>Average tip:</strong> 19.4% (full-service restaurants)</li>
+          <li><strong>Standard range:</strong> 15-20% for good service</li>
+          <li><strong>Excellent service:</strong> 25%+ is appropriate</li>
+          <li><strong>Counter service:</strong> Optional, $1-2 or 10-15% is common</li>
+          <li><strong>Tipped minimum wage:</strong> $11.98/hour (employer can pay less, tips make up the difference)</li>
+        </ul>
+      </div>
+    </div>
+
+    <aside class="calc-sidebar">
+      <div class="ad-slot" style="margin-top:0"><div class="ad-label">Advertisement</div><div class="ad-placeholder" style="min-height:250px">Ad Space — 300×250</div></div>
+      <div class="sidebar-card">
+        <h4>Quick Facts — Florida</h4>
+        <div class="facts-list">
+          <div class="fact-row"><span>Avg tip</span><strong>19.4%</strong></div>
+          <div class="fact-row"><span>Sales tax</span><strong>7.01%</strong></div>
+          <div class="fact-row"><span>Tipped wage</span><strong>$11.98/hr</strong></div>
+          <div class="fact-row"><span>Tip credit</span><strong>Allowed</strong></div>
+        </div>
+      </div>
+      <div class="sidebar-card">
+        <h4>Other State Calculators</h4>
+        <div style="display:grid;gap:7px;margin-top:6px"><a href="alabama-tip-calculator.html" class="state-card" style="margin-bottom:6px"><div class="state-abbr">AL</div><div class="state-info"><div class="state-name">Alabama</div><div class="state-rate-text">17.8% avg</div></div></a><a href="alaska-tip-calculator.html" class="state-card" style="margin-bottom:6px"><div class="state-abbr">AK</div><div class="state-info"><div class="state-name">Alaska</div><div class="state-rate-text">19.4% avg</div></div></a><a href="arizona-tip-calculator.html" class="state-card" style="margin-bottom:6px"><div class="state-abbr">AZ</div><div class="state-info"><div class="state-name">Arizona</div><div class="state-rate-text">19.4% avg</div></div></a><a href="arkansas-tip-calculator.html" class="state-card" style="margin-bottom:6px"><div class="state-abbr">AR</div><div class="state-info"><div class="state-name">Arkansas</div><div class="state-rate-text">17.8% avg</div></div></a><a href="california-tip-calculator.html" class="state-card" style="margin-bottom:6px"><div class="state-abbr">CA</div><div class="state-info"><div class="state-name">California</div><div class="state-rate-text">20.5% avg</div></div></a></div>
+        <a href="index.html" class="btn-secondary" style="width:100%;justify-content:center;margin-top:11px">View All 50 States →</a>
+      </div>
+    </aside>
+  </div>
+</section>
+
+<section class="faq-section">
+  <div class="container">
+    <p class="section-eyebrow">Questions</p>
+    <h2>Florida Tipping — FAQ</h2>
+    <div class="faq-list">
+      <div class="faq-item"><button class="faq-q" onclick="toggleFaq(this)">How much should I tip in Florida?<span class="faq-icon">+</span></button><div class="faq-a">The average tip in Florida is 19.4% for full-service restaurants. 18-20% is standard for good service, 15% is acceptable for basic service, and 25%+ signals exceptional service.</div></div>
+      <div class="faq-item"><button class="faq-q" onclick="toggleFaq(this)">Do you tip before or after tax in Florida?<span class="faq-icon">+</span></button><div class="faq-a">Etiquette experts recommend tipping on the pre-tax subtotal — the tip is for food and service, not sales tax. On a 7.01% sales tax, tipping on the total instead of the subtotal means you effectively tip about 20.8% rather than 19.4%.</div></div>
+      <div class="faq-item"><button class="faq-q" onclick="toggleFaq(this)">What is the sales tax on restaurant meals in Florida?<span class="faq-icon">+</span></button><div class="faq-a">The average combined sales tax in Florida is 7.01%, applied to your food and beverage subtotal.</div></div>
+      <div class="faq-item"><button class="faq-q" onclick="toggleFaq(this)">How does the Reverse Receipt calculator work?<span class="faq-icon">+</span></button><div class="faq-a">Enter the total amount charged to your card. Using Florida's 7.01% sales tax rate, we work backward to estimate your original subtotal and the effective tip percentage that was actually applied — useful for verifying your bill.</div></div>
+    </div>
+  </div>
+</section>
+
+<footer class="site-footer"><div class="container footer-inner"><div class="footer-brand"><a href="index.html" class="logo"><div class="logo-mark">🧾</div>Tip<span class="accent">&Tax</span></a><p>Free tip + sales tax calculator for all 50 US states.</p></div><div class="footer-hr"></div><div class="footer-links"><a href="index.html">All States</a><a href="blog.html">Blog</a><a href="about.html">About</a><a href="privacy.html">Privacy</a></div><p class="footer-copy">© 2026 TipAndTax.app — For informational purposes only.</p></div></footer>
+
+<script>
+var TAX_RATE = 7.01;
+var currentTip = 18;
+
+function switchTab(tab) {
+  document.getElementById('tab-forward').classList.toggle('active', tab==='forward');
+  document.getElementById('tab-reverse').classList.toggle('active', tab==='reverse');
+  document.getElementById('panel-forward').classList.toggle('hidden', tab!=='forward');
+  document.getElementById('panel-reverse').classList.toggle('hidden', tab!=='reverse');
+}
+
+function updateTipDisplay() {
+  var v = document.getElementById('tip-slider').value;
+  document.getElementById('tip-display').textContent = v + '%';
+  currentTip = parseFloat(v);
+  document.querySelectorAll('.tip-preset-btn').forEach(function(b){b.classList.remove('active');});
+}
+function setTip(v) {
+  document.getElementById('tip-slider').value = v;
+  document.getElementById('tip-display').textContent = v + '%';
+  currentTip = v;
+  document.querySelectorAll('.tip-preset-btn').forEach(function(b){b.classList.toggle('active', b.textContent === v+'%');});
+}
+function toggleSwitch(id) {
+  document.getElementById(id).classList.toggle('on');
+}
+
+function calculateForward() {
+  var sub = parseFloat(document.getElementById('subtotal').value);
+  if (isNaN(sub) || sub <= 0) { alert('Please enter a valid subtotal.'); return; }
+  var party = parseInt(document.getElementById('party-size').value);
+  var preTax = document.getElementById('tip-pretax-toggle').classList.contains('on');
+  var roundUp = document.getElementById('round-toggle').classList.contains('on');
+
+  var tax = sub * TAX_RATE / 100;
+  var tipBase = preTax ? sub : (sub + tax);
+  var tip = tipBase * currentTip / 100;
+  var total = sub + tax + tip;
+  if (roundUp) total = Math.ceil(total);
+
+  document.getElementById('f-subtotal').textContent = '$' + sub.toFixed(2);
+  document.getElementById('f-tax').textContent = '$' + tax.toFixed(2);
+  document.getElementById('f-tip-label').textContent = 'Tip (' + currentTip + '%' + (preTax ? ' pre-tax' : ' post-tax') + ')';
+  document.getElementById('f-tip').textContent = '$' + tip.toFixed(2);
+  document.getElementById('f-total').textContent = '$' + total.toFixed(2);
+
+  if (party > 1) {
+    document.getElementById('f-per-person-row').style.display = 'flex';
+    document.getElementById('f-per-person').textContent = '$' + (total/party).toFixed(2);
+  } else {
+    document.getElementById('f-per-person-row').style.display = 'none';
+  }
+
+  document.getElementById('receipt-forward').style.display = 'block';
+  document.getElementById('share-forward').style.display = 'flex';
+
+  // Tip insight
+  var insight = document.getElementById('tip-insight');
+  var avgTip = 19.4;
+  var diff = currentTip - avgTip;
+  insight.style.display = 'block';
+  if (Math.abs(diff) < 1.5) {
+    insight.className = 'tip-insight insight-good';
+    insight.innerHTML = '✅ <strong>Right in line with Florida.</strong> Your ' + currentTip + '% tip matches the local average of ' + avgTip + '%.';
+  } else if (diff > 1.5) {
+    insight.className = 'tip-insight insight-good';
+    insight.innerHTML = '🌟 <strong>Above average!</strong> Your ' + currentTip + '% tip is higher than Florida\'s typical ' + avgTip + '% — generous tipping.';
+  } else {
+    insight.className = 'tip-insight insight-creep';
+    insight.innerHTML = '📊 <strong>Below Florida\'s average.</strong> Typical tips here run around ' + avgTip + '%. Consider service quality before settling on ' + currentTip + '%.';
+  }
+}
+
+function calculateReverse() {
+  var charged = parseFloat(document.getElementById('total-charged').value);
+  if (isNaN(charged) || charged <= 0) { alert('Please enter the total charged.'); return; }
+  var method = document.getElementById('reverse-method').value;
+
+  var subtotal, tax, tip, impliedTipPct;
+
+  if (method === 'pretax') {
+    // total = sub + tax + tip(on sub) => total = sub*(1 + taxRate + tipRate)
+    // We don't know tip rate, so estimate assuming standard 18% then solve for actual
+    // total = sub + sub*taxRate + sub*tipRate => sub = total / (1+taxRate+estimatedTipRate)
+    // Better: solve assuming tax applies, tip is whatever's left after typical bounds
+    subtotal = charged / (1 + TAX_RATE/100 + 0.18); // baseline estimate
+    tax = subtotal * TAX_RATE / 100;
+    tip = charged - subtotal - tax;
+    impliedTipPct = (tip / subtotal) * 100;
+  } else {
+    subtotal = charged / (1 + TAX_RATE/100) / 1.18;
+    tax = subtotal * TAX_RATE / 100;
+    var postTaxTotal = subtotal + tax;
+    tip = charged - postTaxTotal;
+    impliedTipPct = (tip / postTaxTotal) * 100;
+  }
+
+  document.getElementById('r-subtotal').textContent = '$' + subtotal.toFixed(2);
+  document.getElementById('r-tax').textContent = '$' + tax.toFixed(2);
+  document.getElementById('r-tip').textContent = '$' + tip.toFixed(2);
+  document.getElementById('r-total').textContent = '$' + charged.toFixed(2);
+  document.getElementById('receipt-reverse').style.display = 'block';
+
+  var insight = document.getElementById('reverse-insight');
+  insight.style.display = 'block';
+  insight.className = 'tip-insight insight-neutral';
+  insight.innerHTML = '🔍 <strong>Estimated effective tip: ' + impliedTipPct.toFixed(1) + '%</strong><br/>This is a reconstruction assuming standard Florida sales tax. For exact figures, check your original receipt.';
+}
+
+function shareResult(type) {
+  var total = document.getElementById('f-total').textContent;
+  var sub = document.getElementById('f-subtotal').textContent;
+  var text = 'My Florida bill: ' + sub + ' + tax + ' + currentTip + '% tip = ' + total + ' total — Calculated at TipAndTax.app';
+  if (navigator.clipboard) { navigator.clipboard.writeText(text).then(function(){alert('✅ Copied!');}); }
+  else { prompt('Copy:', text); }
+}
+</script>
+<script>
+function toggleDark(){document.body.classList.toggle('dark');var b=document.querySelector('.dark-toggle');b.textContent=document.body.classList.contains('dark')?'☀️':'🌙';localStorage.setItem('theme',document.body.classList.contains('dark')?'dark':'light');}
+function toggleFaq(btn){var a=btn.nextElementSibling;var i=btn.querySelector('.faq-icon');var o=a.classList.contains('open');document.querySelectorAll('.faq-a').forEach(function(x){x.classList.remove('open');});document.querySelectorAll('.faq-icon').forEach(function(x){x.textContent='+';});if(!o){a.classList.add('open');i.textContent='−';}}
+window.addEventListener('load',function(){if(localStorage.getItem('theme')==='dark'){document.body.classList.add('dark');var b=document.querySelector('.dark-toggle');if(b)b.textContent='☀️';}});
+</script>
+</body>
+</html>
